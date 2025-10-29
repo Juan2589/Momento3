@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mi Librería — Biblioteca</title>
+  <link rel="stylesheet" href="diseño.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-left">
+      <h1 class="logo">Mi Librería</h1>
+      <div class="search-wrap">
+        <input id="searchInput" class="input search" placeholder="Buscar libros por título o autor..." />
+        <button id="searchBtn" class="btn small">Buscar</button>
+      </div>
+    </div>
+    <div class="top-right">
+      <div id="userGreeting" class="user-greet">Hola</div>
+      <button id="btnSalir" class="btn ghost">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <section class="filters">
+    <button class="filter-btn active" data-cat="all">Todos</button>
+    <button class="filter-btn" data-cat="fantasy">Fantasía</button>
+    <button class="filter-btn" data-cat="fiction">Ficción</button>
+    <button class="filter-btn" data-cat="science">Ciencia</button>
+    <button class="filter-btn" data-cat="history">Historia</button>
+  </section>
+
+  <main class="content">
+    <aside class="sidebar">
+      <h3>Mis listas</h3>
+      <button id="btnBiblioteca" class="side-btn">Biblioteca</button>
+      <button id="btnPorLeer" class="side-btn">Por leer</button>
+      <button id="btnLeidos" class="side-btn">Leídos</button>
+      <div class="side-list" id="sideList"></div>
+    </aside>
+
+    <section class="grid-wrap">
+      <div id="status" class="status"></div>
+      <div id="booksGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

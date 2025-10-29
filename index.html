@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Librería Virtual — Login</title>
+  <link rel="stylesheet" href="diseño.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="container-center">
+    <section class="auth-card" id="loginSection">
+      <h2 class="brand">Mi Librería</h2>
+      <p class="sub">Inicia sesión para entrar a tu biblioteca</p>
+
+      <label class="lbl">Usuario</label>
+      <input id="user" class="input" placeholder="tu_usuario" />
+
+      <label class="lbl">Contraseña</label>
+      <input id="pass" class="input" type="password" placeholder="********" />
+
+      <div id="msgError" class="msg msg-error"></div>
+
+      <div class="row">
+        <button id="btnLogin" class="btn primary">Iniciar sesión</button>
+        <button id="linkRegistro" class="btn ghost">Regístrate</button>
+      </div>
+    </section>
+
+    <section class="auth-card hidden" id="registerSection">
+      <h2 class="brand">Crear cuenta</h2>
+      <label class="lbl">Usuario</label>
+      <input id="newUser" class="input" placeholder="elige_un_usuario" />
+
+      <label class="lbl">Contraseña</label>
+      <input id="newPass" class="input" type="password" placeholder="elige_una_contraseña" />
+
+      <div id="msgRegistro" class="msg msg-info"></div>
+
+      <div class="row">
+        <button id="btnRegistrar" class="btn primary">Registrar</button>
+        <button id="volverLogin" class="btn ghost">Volver</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
